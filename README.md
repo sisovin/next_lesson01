@@ -1,36 +1,117 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Next.js Lesson-01: Counter Application
+
+A simple Counter application built with Next.js 15.1.6, demonstrating client-side state management and component architecture.
+
+## Features
+
+- Interactive counter with increment, decrement, and reset functionality
+- Responsive design using Tailwind CSS
+- Client-side state management with React hooks
+- Custom font integration with Geist Sans and Geist Mono
+
+## Project Structure
+
+```bash
+next_lesson01/
+├── app/
+│   ├── Counter.js        # Client-side counter component
+│   ├── layout.js         # Root layout with font configuration
+│   ├── page.js           # Main page component
+│   └── globals.css       # Global styles
+```
 
 ## Getting Started
 
-First, run the development server:
+1. Clone this repository
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the application.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Key Components
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Counter Component (
 
-## Learn More
+Counter.js
 
-To learn more about Next.js, take a look at the following resources:
+)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Client-side component using React's useState hook
+- Features increment, decrement, and reset buttons
+- Styled with Tailwind CSS
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Layout (`layout.js`)
 
-## Deploy on Vercel
+- Configures Geist Sans and Geist Mono fonts
+- Provides base HTML structure
+- Applies font variables and antialiasing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Home Page (`page.js`)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Main page layout with responsive grid
+- Integrates the Counter component
+- Includes footer with external links
+
+## Technology Stack
+
+- Next.js 14
+- React
+- Tailwind CSS
+- next/font for optimized font loading
+
+## Development
+
+Make changes to the files and see them reflected immediately in your browser:
+
+-
+
+Counter.js
+
+for counter logic and UI
+-
+
+layout.js
+
+for app-wide configurations
+-
+
+page.js
+
+ for main page structure
+
+## Author of the Project
+
+Author: **[Chieng Sisovin](https://github.com/sisovin)**
+
+## GitHub Integration Steps
+
+1. **Initialize Git Repository:**
+
+   ```sh
+   git init
+   ```
+
+2. **Add Remote Repository:**
+
+   ```sh
+   git remote add origin https://github.com/sisovin/next_lesson01.git
+   ```
+
+3. **Commit and Push Changes:**
+
+   ```sh
+   git add .
+   git commit -m "Initial commit"
+   git push -u origin main
+   ```
+
+```
